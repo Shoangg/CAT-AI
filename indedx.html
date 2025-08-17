@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAT Mock AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CAT Mock Test AI</h1>
+        
+        <!-- Section Selection -->
+        <div class="section-select" id="sectionSelect">
+            <h2>Select Section:</h2>
+            <div class="buttons">
+                <button onclick="startTest('VARC')">Verbal Ability & Reading Comprehension</button>
+                <button onclick="startTest('DILR')">Data Interpretation & Logical Reasoning</button>
+                <button onclick="startTest('QA')">Quantitative Aptitude</button>
+            </div>
+        </div>
+
+        <!-- Loading -->
+        <div class="loading" id="loading" style="display:none;">
+            <div class="spinner"></div>
+            <p>Generating questions...</p>
+        </div>
+
+        <!-- Test Interface -->
+        <div class="test-container" id="testContainer" style="display:none;">
+            <div class="test-header">
+                <div class="timer" id="timer">40:00</div>
+                <div class="question-counter" id="questionCounter">Question 1 of 22</div>
+            </div>
+            
+            <div class="question-card">
+                <div class="question-text" id="questionText"></div>
+                <div class="options" id="optionsContainer"></div>
+                <button class="next-btn" id="nextBtn" onclick="nextQuestion()">Next</button>
+            </div>
+        </div>
+
+        <!-- Results -->
+        <div class="results" id="results" style="display:none;">
+            <h2>Test Results</h2>
+            <div class="score-display" id="scoreDisplay"></div>
+            <button onclick="restartTest()">Take Another Test</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
